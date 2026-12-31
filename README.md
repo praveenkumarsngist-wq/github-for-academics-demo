@@ -5,7 +5,9 @@ Demo repository for the **GitHub for Academics** workshop for faculty members an
 > All numbers in this project are made up for teaching. No real student data is used.
 
 ## Research question
-Do students who study more hours score higher in the final exam?
+Is there a relationship between weekly study hours and final exam scores among undergraduate students?
+
+**Hypothesis:** More study hours are linked to higher exam scores.
 
 ## Project structure
 | Folder or file | What it holds |
