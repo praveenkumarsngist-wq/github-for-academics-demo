@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Study hours and exam scores: a sample research project"
+authors:
+  - family-names: "K S"
+    given-names: "Praveenkumar"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/praveenkumarsngist-wq/github-for-academics-demo"
